@@ -792,12 +792,13 @@ h1, h2, h3, h4 {
   }
 
   .site-brand {
-    font-size: 1.02rem;
+    font-size: 0.94rem;
+    white-space: nowrap;
   }
 
   .header-cta {
-    padding: 8px 12px;
-    font-size: 0.8rem;
+    padding: 6px 10px;
+    font-size: 0.74rem;
     white-space: nowrap;
     flex-shrink: 0;
   }
@@ -944,8 +945,10 @@ h1, h2, h3, h4 {
   }
 
   .btn-action {
-    width: 100%;
-    padding: 14px 16px;
-    font-size: 0.98rem;
+    width: auto;
+    max-width: 100%;
+    padding: 11px 18px;
+    font-size: 0.86rem;
+    line-height: 1.25;
   }
 }
